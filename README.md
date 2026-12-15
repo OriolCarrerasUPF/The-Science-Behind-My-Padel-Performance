@@ -1,6 +1,6 @@
 # The Science Behind My Padel Performance
 
-Personal data-mining project (Data Mining course, UPF, autumn term 2026).
+Personal data-mining project (Data Mining course, UPF, 1st Term 2026-2027).
 
 **Question:** which factors are most strongly associated with my performance when I play padel?
 **A-priori hypotheses** (stated in the concept note, before analysing the data): sleep quality and start time influence how well I play.
