@@ -1,0 +1,65 @@
+antecedent,consequent,n_sessions,support,confidence,lift
+Colleague=Low (<=6) & Side=Right,Perf=Bad,3,0.14285714285714285,1.0,2.625
+Grip=Low (<=5) & SleepQuality=High (9-10),Perf=Bad,3,0.14285714285714285,1.0,2.625
+Side=Right & Temp=Mid (13-18 C),Perf=Bad,5,0.23809523809523808,0.8333333333333334,2.1875
+DiagOpp=Mid (6.5-7) & Side=Right,Perf=Bad,4,0.19047619047619047,0.8,2.1
+Side=Right & Type=Friendly,Perf=Bad,4,0.19047619047619047,0.8,2.1
+Mental=Low (<=6),Perf=Bad,3,0.14285714285714285,0.75,1.96875
+DiagOpp=Mid (6.5-7) & Type=Friendly,Perf=Bad,3,0.14285714285714285,0.75,1.96875
+Mental=Low (<=6) & Temp=Mid (13-18 C),Perf=Bad,3,0.14285714285714285,0.75,1.96875
+Side=Right & Slot=Afternoon,Perf=Bad,3,0.14285714285714285,0.75,1.96875
+Slot=Morning & Temp=Mid (13-18 C),Perf=Bad,3,0.14285714285714285,0.75,1.96875
+Temp=Mid (13-18 C) & Type=Friendly,Perf=Bad,5,0.23809523809523808,0.7142857142857143,1.8750000000000002
+DiagOpp=Mid (6.5-7) & Temp=Mid (13-18 C),Perf=Bad,4,0.19047619047619047,0.6666666666666666,1.75
+RestDays=Low (0-2 d) & Side=Right,Perf=Bad,4,0.19047619047619047,0.6666666666666666,1.75
+SleepQuality=High (9-10) & Temp=Mid (13-18 C),Perf=Bad,4,0.19047619047619047,0.6666666666666666,1.75
+DiagOpp=Mid (6.5-7),Perf=Bad,5,0.23809523809523808,0.625,1.640625
+Slot=Morning,Perf=Bad,3,0.14285714285714285,0.6,1.575
+Colleague=Low (<=6) & Humidity=Mid (60-85%),Perf=Bad,3,0.14285714285714285,0.6,1.575
+Colleague=Low (<=6) & SleepHours=Mid (6-8 h),Perf=Bad,3,0.14285714285714285,0.6,1.575
+Grip=Low (<=5) & Temp=Mid (13-18 C),Perf=Bad,3,0.14285714285714285,0.6,1.575
+Grip=Mid (6-7) & RestDays=Low (0-2 d),Perf=Bad,3,0.14285714285714285,0.6,1.575
+Humidity=Mid (60-85%) & RestDays=Low (0-2 d),Perf=Bad,3,0.14285714285714285,0.6,1.575
+Humidity=Mid (60-85%) & Type=Friendly,Perf=Bad,3,0.14285714285714285,0.6,1.575
+Physical=Low (<=6) & Side=Right,Perf=Bad,3,0.14285714285714285,0.6,1.575
+Physical=Mid (7-8) & RestDays=Low (0-2 d),Perf=Bad,3,0.14285714285714285,0.6,1.575
+Physical=Mid (7-8) & Temp=Mid (13-18 C),Perf=Bad,3,0.14285714285714285,0.6,1.575
+Side=Right & Slot=Morning,Perf=Bad,3,0.14285714285714285,0.6,1.575
+Slot=Afternoon & Temp=Mid (13-18 C),Perf=Bad,3,0.14285714285714285,0.6,1.575
+Colleague=High (>=7.5) & Slot=Evening,Perf=Good,3,0.14285714285714285,1.0,2.625
+Colleague=High (>=7.5) & Type=Training,Perf=Good,3,0.14285714285714285,1.0,2.625
+DiagOpp=Low (<=6) & Humidity=High (>85%),Perf=Good,3,0.14285714285714285,1.0,2.625
+DiagOpp=Low (<=6) & Side=Left,Perf=Good,3,0.14285714285714285,1.0,2.625
+Grip=High (8-10) & Mental=High (9-10),Perf=Good,3,0.14285714285714285,1.0,2.625
+Grip=High (8-10) & RestDays=Low (0-2 d),Perf=Good,3,0.14285714285714285,1.0,2.625
+SleepHours=Mid (6-8 h) & Type=Training,Perf=Good,3,0.14285714285714285,1.0,2.625
+DiagOpp=Low (<=6) & Mental=High (9-10),Perf=Good,4,0.19047619047619047,0.8,2.1
+DiagOpp=Low (<=6) & RestDays=Low (0-2 d),Perf=Good,4,0.19047619047619047,0.8,2.1
+Colleague=High (>=7.5) & Physical=Low (<=6),Perf=Good,3,0.14285714285714285,0.75,1.96875
+Colleague=High (>=7.5) & SleepHours=Mid (6-8 h),Perf=Good,3,0.14285714285714285,0.75,1.96875
+DiagOpp=Low (<=6) & Grip=Mid (6-7),Perf=Good,3,0.14285714285714285,0.75,1.96875
+DiagOpp=Low (<=6) & SleepQuality=High (9-10),Perf=Good,3,0.14285714285714285,0.75,1.96875
+DiagOpp=Low (<=6) & Temp=Mid (13-18 C),Perf=Good,3,0.14285714285714285,0.75,1.96875
+Grip=Mid (6-7) & SleepQuality=High (9-10),Perf=Good,3,0.14285714285714285,0.75,1.96875
+Humidity=High (>85%) & Slot=Evening,Perf=Good,3,0.14285714285714285,0.75,1.96875
+Humidity=High (>85%) & Type=Training,Perf=Good,3,0.14285714285714285,0.75,1.96875
+Mental=High (9-10) & Side=Left,Perf=Good,3,0.14285714285714285,0.75,1.96875
+Mental=High (9-10) & SleepQuality=High (9-10),Perf=Good,3,0.14285714285714285,0.75,1.96875
+Mental=High (9-10) & Slot=Afternoon,Perf=Good,3,0.14285714285714285,0.75,1.96875
+Physical=High (9-10) & RestDays=Low (0-2 d),Perf=Good,3,0.14285714285714285,0.75,1.96875
+Physical=High (9-10) & Slot=Afternoon,Perf=Good,3,0.14285714285714285,0.75,1.96875
+Physical=Low (<=6) & Slot=Evening,Perf=Good,3,0.14285714285714285,0.75,1.96875
+Physical=Low (<=6) & Type=Training,Perf=Good,3,0.14285714285714285,0.75,1.96875
+SleepHours=Mid (6-8 h) & Slot=Evening,Perf=Good,3,0.14285714285714285,0.75,1.96875
+DiagOpp=Low (<=6),Perf=Good,5,0.23809523809523808,0.7142857142857143,1.8750000000000002
+Mental=High (9-10) & RestDays=Low (0-2 d),Perf=Good,5,0.23809523809523808,0.7142857142857143,1.8750000000000002
+Colleague=High (>=7.5),Perf=Good,4,0.19047619047619047,0.6666666666666666,1.75
+Grip=High (8-10),Perf=Good,3,0.14285714285714285,0.6,1.575
+DiagOpp=Low (<=6) & SleepHours=Mid (6-8 h),Perf=Good,3,0.14285714285714285,0.6,1.575
+Grip=Mid (6-7) & Temp=Low (<13 C),Perf=Good,3,0.14285714285714285,0.6,1.575
+Humidity=High (>85%) & SleepHours=Mid (6-8 h),Perf=Good,3,0.14285714285714285,0.6,1.575
+Mental=High (9-10) & Physical=High (9-10),Perf=Good,3,0.14285714285714285,0.6,1.575
+Mental=High (9-10) & SleepHours=Mid (6-8 h),Perf=Good,3,0.14285714285714285,0.6,1.575
+Mental=High (9-10) & Temp=Mid (13-18 C),Perf=Good,3,0.14285714285714285,0.6,1.575
+RestDays=Low (0-2 d) & Side=Left,Perf=Good,3,0.14285714285714285,0.6,1.575
+SleepHours=Mid (6-8 h) & SleepQuality=High (9-10),Perf=Good,3,0.14285714285714285,0.6,1.575

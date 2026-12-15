@@ -1,0 +1,33 @@
+variable,value,n,median_perf,P(Bad),P(Good),lift_bad,lift_good,use
+Wind,Low (<10 km/h),20,7.0,0.35,0.4,0.91875,1.05,testable
+Wind,High (>=20 km/h),1,3.0,1.0,0.0,2.625,0.0,descriptive only
+Sleep_duration,Low (<6 h),4,6.5,0.5,0.25,1.3125,0.65625,descriptive only
+Sleep_duration,Mid (6-8 h),13,7.0,0.3076923076923077,0.46153846153846156,0.8076923076923078,1.2115384615384617,testable
+Sleep_duration,High (>8 h),4,6.25,0.5,0.25,1.3125,0.65625,descriptive only
+Temperature,Low (<13 C),6,7.25,0.16666666666666666,0.5,0.4375,1.3125,testable
+Temperature,Mid (13-18 C),13,6.0,0.5384615384615384,0.3076923076923077,1.4134615384615385,0.8076923076923078,testable
+Temperature,High (>18 C),2,7.25,0.0,0.5,0.0,1.3125,descriptive only
+Humidity,Low (<60%),3,7.0,0.3333333333333333,0.3333333333333333,0.875,0.875,descriptive only
+Humidity,Mid (60-85%),10,6.75,0.4,0.3,1.05,0.7875,testable
+Humidity,High (>85%),8,7.25,0.375,0.5,0.984375,1.3125,testable
+Days_without_playing,Low (0-2 d),11,7.0,0.45454545454545453,0.45454545454545453,1.1931818181818181,1.1931818181818181,testable
+Days_without_playing,Mid (3-4 d),5,6.5,0.4,0.4,1.05,1.05,testable
+Days_without_playing,High (5+ d),5,7.0,0.2,0.2,0.525,0.525,testable
+Sleep_quality,Low (<=7),5,7.0,0.4,0.2,1.05,0.525,testable
+Sleep_quality,Mid (8),8,7.0,0.25,0.375,0.65625,0.984375,testable
+Sleep_quality,High (9-10),8,6.75,0.5,0.5,1.3125,1.3125,testable
+Physical_status,Low (<=6),8,7.0,0.375,0.375,0.984375,0.984375,testable
+Physical_status,Mid (7-8),7,7.0,0.42857142857142855,0.2857142857142857,1.125,0.75,testable
+Physical_status,High (9-10),6,7.0,0.3333333333333333,0.5,0.875,1.3125,testable
+Mental_status,Low (<=6),4,6.0,0.75,0.25,1.96875,0.65625,descriptive only
+Mental_status,Mid (7-8),8,7.0,0.375,0.25,0.984375,0.65625,testable
+Mental_status,High (9-10),9,7.5,0.2222222222222222,0.5555555555555556,0.5833333333333334,1.4583333333333335,testable
+Grip_status,Low (<=5),6,6.5,0.5,0.16666666666666666,1.3125,0.4375,testable
+Grip_status,Mid (6-7),10,7.0,0.3,0.4,0.7875,1.05,testable
+Grip_status,High (8-10),5,7.5,0.4,0.6,1.05,1.575,testable
+Diagonal_opponent_performance,Low (<=6),7,7.5,0.14285714285714285,0.7142857142857143,0.375,1.8750000000000002,testable
+Diagonal_opponent_performance,Mid (6.5-7),8,6.0,0.625,0.125,1.640625,0.328125,testable
+Diagonal_opponent_performance,High (>=7.5),5,7.0,0.4,0.4,1.05,1.05,testable
+Colleague_performance,Low (<=6),8,6.5,0.5,0.25,1.3125,0.65625,testable
+Colleague_performance,Mid (6.5-7),5,7.0,0.2,0.2,0.525,0.525,testable
+Colleague_performance,High (>=7.5),6,7.5,0.3333333333333333,0.6666666666666666,0.875,1.75,testable

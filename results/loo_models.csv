@@ -1,0 +1,4 @@
+model,LOO_MAE
+Baseline (always predict the mean),1.171428571428572
+Hypothesis: sleep quality + start hour,1.2492255535707604
+Exploratory: mental status,1.1066471443600263
